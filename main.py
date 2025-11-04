@@ -12,3 +12,17 @@ def draw():
                 ),
             color=(70,70,70)
             )
+
+    snake_segments = [
+                {},
+                {},
+                {},
+            ]
+
+    for segment in snake_segments:
+        screen.draw.filled_rect(
+                Rect(
+                    segment[]*cell_size, segment[]*cell_size, cell_size-1,cell_size-1
+                    ),
+            color=()
+        )
